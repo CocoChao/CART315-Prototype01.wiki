@@ -21,7 +21,6 @@ Imagine, you are a supervisor in a summer camp and recess is about to end. The k
 * Create a cozy secret room inside the cave
 
 _Used the FREE Stylized PBR Textures Pack by Lumo-Art 3D_
-_Unity Project_
 
 ***
 ### Image Inspo : Maze by Catlike Coding
