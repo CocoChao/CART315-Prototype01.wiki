@@ -1,7 +1,7 @@
 # Editing Prototype 1 - Design Journal
 
 ## Inspiration 
-This prototype is highly inspired by space exploration games. I wanted to combine the concept of a hall with countless rooms with an open environment, and observe which option is best for the character to navigate. 
+This prototype is highly inspired by space exploration games. I wanted to combine the concept of a hall with countless rooms with an open environment, and observe which option is best for the user to navigate. 
 
 ## Story & Goal
 Imagine, you are a supervisor in a summer camp and recess is about to end. The kids are playing hide and seek, and you must find all 20 of them. They are all in their red uniforms and they are hidden in the backyard and in the rooms. To have a better view, you decide to climb to the balcony to find the other kids. While you search for the kids, you get distracted by the playground and ride the wooden ring. Then, you discover a cave in the rocky mountain…
