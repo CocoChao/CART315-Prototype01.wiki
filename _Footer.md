@@ -1,1 +1,1 @@
-Welcome to CART315-Prototype01 Wiki!
+Welcome to the CART315-Prototype01 wiki!
