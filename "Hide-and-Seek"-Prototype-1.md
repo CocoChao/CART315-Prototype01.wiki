@@ -17,6 +17,7 @@ Imagine, you are a supervisor in a summer camp and recess is about to end. The k
 * Click anywhere to build stairs or platforms
 
 ## Features to implement
+* Add a score with the number of kids found and the number of kids lost
 * Make the user slide in the playground
 * Make the user ride the playground ring
 * Make the user ride the swing
