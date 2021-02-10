@@ -3,7 +3,7 @@
 ## Inspiration 
 This prototype is highly inspired by space exploration games. I wanted to combine the concept of a hall with countless rooms with an open environment, and observe which option is best for the character to navigate. 
 
-Image Inspo #1 : Maze by Catlike Coding
+Image Inspo : Maze by Catlike Coding
 ![Maze by Catlike Coding](https://catlikecoding.com/unity/tutorials/maze/12-exploring.png)
 
 ## Story & Goal
@@ -14,7 +14,13 @@ Imagine, you are a supervisor in a summer camp and recess is about to end. The k
 * "R" to rotate the tree leaves and the playground ring
 * Kick the toys when character collides with basketballs and soccer balls in the backyard
 * Find and pick up the 20 kids that are playing hide-and-seek
+* Click anywhere to build stairs or platforms
 
+## Features to implement
+* Make the user slide in the playground
+* Make the user ride the playground ring
+* Make the user ride the swing
+* Create a cozy secret room inside the cave
 
 ## Questions for play tester:
 * What is your first impression of the game?
