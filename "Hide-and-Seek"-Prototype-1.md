@@ -42,7 +42,7 @@ _Used the FREE Stylized PBR Textures Pack by Lumo-Art 3D_
 * **First impression and overall experience with the game:**
 Most play testers enjoyed exploring the world and the environment. It also reminded them of a childhood game. This game was easy and "relaxing" to play because the player can jump over the walls in the maze. 
 * **How the players understood the story and the goal of the game:**
-They seemed to be disoriented at the beginning of the game, but they would start searching for other red capsules after interacting with the first red capsule. Some assumed the goal of the game is to search all the hidden red capsules by reading the title "Hide and Seek" and had to read the Wiki to understand the story of the game.
+They seemed to be disoriented at the beginning, but they would start searching for other red capsules after interacting with the first red capsule. Some assumed that the goal is to search all the hidden red capsules by reading the title "Hide and Seek" and had to read the Wiki to understand the story of the game.
 * **Interesting features:**
 Many found the contrast between the density of the maze and the open area interesting, and the possibility to rotate the trees with "R" although it did not really serve a purpose. 
 * **Aspects to improve:**
