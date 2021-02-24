@@ -46,7 +46,7 @@ They seemed to be disoriented at the beginning of the game, but they would start
 * **Interesting features:**
 Many found the contrast between the density of the maze and the open area interesting, and the possibility to rotate the trees with "R" although it did not really serve a purpose. 
 * **Aspects to improve:**
-There were a lot of features that did not serve a purpose in the game, but it would be interesting to implement them to solve a problem. For example, the swing and the playground which were only decorations. They suggested I add a score counter and instructions text for the player to understand the game at the beginning. They also recommended to add a feature using a mouse to look around, to be able to delete the created platform (because the character would be stuck between the platforms) and/or use the toys/balls to solve a puzzle instead of blocking the way, along with the click feature to create a more complex maze as well.
+There were a lot of features that did not serve a purpose in the game, but it would be interesting to implement them to solve a problem. For example, the swing and the playground which were only decorations. They suggested that I add a score counter and instructions for the player to understand the game at the beginning. They also recommended to add a feature using a mouse to look around, to be able to delete the created platform (because the character would be stuck between the platforms), use the balls to solve a puzzle instead of blocking the way, and the click feature to create a more complex maze as well.
 * **Time spent playtesting:**
 Most of the play testers spent 10 to 15 minutes to test all the features and explore the world.
 
