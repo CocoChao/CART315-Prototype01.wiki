@@ -37,4 +37,16 @@ _Used the FREE Stylized PBR Textures Pack by Lumo-Art 3D_
 * Which features did you test?
 * How much time did you take to explore the game?
 
+***
+## Feedback from playtesters:
+* First impression and overall experience with the game:
+Most play testers enjoyed exploring the world and the environment. It also reminded them of a childhood game. This game was easy and "relaxing" to play because the player can jump over the walls in the maze. 
+* How the players understood the story and the goal of the game:
+They seemed to be disoriented at the beginning of the game, but they would start searching for other red capsules after interacting with the first red capsule. Some assumed the goal of the game is to search all the hidden red capsules by reading the title "Hide and Seek" and had to read the Wiki to understand the story of the game.
+* Interesting features:
+Many found the contrast between the density of the maze and the open area interesting, and the possibility to rotate the trees with "R" although it did not really serve a purpose. 
+* Aspects to improve:
+There were a lot of features that did not serve a purpose in the game, but it would be interesting to implement them to solve a problem. For example, the swing and the playground which were only decorations. They suggested I add a score counter and instructions text for the player to understand the game at the beginning. They also recommended to add a feature using a mouse to look around, to be able to delete the created platform (because the character would be stuck between the platforms) and/or use the toys/balls to solve a puzzle instead of blocking the way, along with the click feature to create a more complex maze as well.
+* Time spent playtesting:
+Most of the play testers spent 10 to 15 minutes to test all the features and explore the world.
 
