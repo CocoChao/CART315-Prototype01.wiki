@@ -1,4 +1,4 @@
-# Editing Prototype 1 - Design Journal
+# Prototype 1 - Design Journal
 
 ## Inspiration 
 This prototype is highly inspired by space exploration games. I wanted to combine the concept of a hall with countless rooms with an open environment, and observe which option is best for the user to navigate. 
